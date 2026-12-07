@@ -2,7 +2,7 @@
 - 👀 I’m interested in 3D design and game development
 - 🌱 I’m currently learning software engineering
 - 💞️ I’m looking to collaborate on software skills development
-- 📫 How to reach me is by my Email:ikazedi26@gmail.com, instagram:IKAZE Divin
+- 📫 How to reach me is by my Email:ikazedi26@gmail.com, Instagram: IKAZE Divin
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 
